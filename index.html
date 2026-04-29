@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mephistov — Mobile Games</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0A1628;
+      color: #E0E0E0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    h1 { font-size: 2.5rem; color: #FFF; margin-bottom: 0.5rem; }
+    .subtitle { color: #8899AA; font-size: 1.1rem; margin-bottom: 3rem; }
+    .apps { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; }
+    .app-card {
+      background: #111D2E;
+      border-radius: 16px;
+      padding: 2rem;
+      width: 260px;
+      text-align: center;
+      border: 1px solid #1E2D3D;
+      transition: transform 0.2s;
+    }
+    .app-card:hover { transform: translateY(-4px); }
+    .app-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+    .app-card h2 { font-size: 1.3rem; color: #FFF; margin-bottom: 0.5rem; }
+    .app-card p { color: #8899AA; font-size: 0.9rem; line-height: 1.5; }
+    .badge { display: inline-block; margin-top: 1rem; padding: 0.4rem 1rem; background: #1A73E8; color: #FFF; border-radius: 8px; text-decoration: none; font-size: 0.85rem; }
+    .badge:hover { background: #1557B0; }
+    footer { margin-top: 3rem; color: #556677; font-size: 0.8rem; }
+    a { color: #8899AA; }
+  </style>
+</head>
+<body>
+  <h1>🎮 Mephistov</h1>
+  <p class="subtitle">Mobile Games & Apps</p>
+  <div class="apps">
+    <div class="app-card">
+      <div class="app-icon">🎲</div>
+      <h2>Ludus</h2>
+      <p>A collection of classic brain games: Hangman, Water Sort, Sudoku, Word Search, Memory, Flags & more.</p>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.mephistov.ludus" target="_blank">Google Play</a>
+    </div>
+    <div class="app-card">
+      <div class="app-icon">🛡️</div>
+      <h2>TrackShield</h2>
+      <p>Block trackers, ads & malicious domains at the DNS level. Protect your privacy on the go.</p>
+      <a class="badge" href="#">Coming Soon</a>
+    </div>
+  </div>
+  <footer>
+    <p>Contact: <a href="mailto:mephistov@gmail.com">mephistov@gmail.com</a></p>
+    <p style="margin-top:0.5rem">© 2026 Mephistov</p>
+  </footer>
+</body>
+</html>
