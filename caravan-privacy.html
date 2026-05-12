@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Caravan — Políticas de Uso y Privacidad</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #151c33;
+      --card2: #1a2440;
+      --text: #f4f6fb;
+      --muted: #b7c0d6;
+      --accent: #ffb020;
+      --accent2: #4caf50;
+      --blue: #1976d2;
+      --border: rgba(255,255,255,0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #0b1020 0%, #0d1830 60%, #0b1020 100%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      background: rgba(11,16,32,0.95);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(12px);
+    }
+    .logo { font-size: 1.4rem; font-weight: 800; color: var(--accent); letter-spacing: -0.5px; }
+    .logo span { color: var(--text); }
+    .lang-switch { margin-left: auto; display: flex; gap: 6px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 5px 14px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.2s;
+    }
+    .lang-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(255,176,32,0.08); }
+    main { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+    .hero {
+      text-align: center;
+      padding: 40px 20px 32px;
+      margin-bottom: 32px;
+    }
+    .hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 8px; }
+    .hero h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1rem; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(76,175,80,0.12);
+      color: var(--accent2);
+      border: 1px solid rgba(76,175,80,0.3);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h2::before { content: attr(data-icon); font-size: 1.2rem; }
+    p { color: var(--muted); margin-bottom: 10px; font-size: 0.95rem; }
+    ul { color: var(--muted); padding-left: 20px; font-size: 0.95rem; }
+    li { margin-bottom: 6px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } .hero h1 { font-size: 1.6rem; } }
+    .pill {
+      display: inline-block;
+      background: rgba(25,118,210,0.12);
+      color: #64b5f6;
+      border: 1px solid rgba(25,118,210,0.3);
+      border-radius: 8px;
+      padding: 3px 10px;
+      font-size: 0.8rem;
+      margin: 2px;
+    }
+    .contact-box {
+      background: var(--card2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-top: 12px;
+    }
+    .contact-box a { color: var(--accent); text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+    .meta-row { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 12px; }
+    .meta-item { font-size: 0.85rem; color: var(--muted); }
+    .meta-item strong { color: var(--text); }
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🚗 <span>Caravan</span></div>
+  <div class="lang-switch">
+    <button class="lang-btn active" data-target="es">Español</button>
+    <button class="lang-btn" data-target="en">English</button>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════ ESPAÑOL ═══════════════════════════════ -->
+<article data-lang="es" class="active">
+<main>
+  <div class="hero">
+    <div class="badge">✓ Documento oficial para tiendas</div>
+    <h1>Políticas de Uso y <span>Privacidad</span></h1>
+    <p>Caravan — App de coordinación de caravanas en carretera</p>
+    <div class="meta-row" style="justify-content:center">
+      <div class="meta-item"><strong>Última actualización:</strong> 11 de mayo de 2026</div>
+      <div class="meta-item"><strong>Versión:</strong> 1.0</div>
+      <div class="meta-item"><strong>Responsable:</strong> Equipo Caravan / Castor</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="📍">Datos que recopilamos</h2>
+    <p>Para ofrecer las funciones de caravana, Caravan recopila y procesa:</p>
+    <ul>
+      <li><strong>Ubicación GPS en tiempo real</strong> — para mostrar tu posición en el mapa compartido mientras la caravana está activa.</li>
+      <li><strong>Identificadores BLE (Bluetooth)</strong> — para comunicación offline entre dispositivos cercanos.</li>
+      <li><strong>Estado de conectividad</strong> — internet y Bluetooth, para mostrar el estado de cada participante.</li>
+      <li><strong>Audio PTT temporal</strong> — grabaciones de voz cortas para el walkie-talkie. Se eliminan tras la reproducción.</li>
+      <li><strong>Mensajes de texto</strong> — enviados dentro de la sesión de caravana.</li>
+      <li><strong>Nombre de usuario</strong> — elegido por ti al crear o unirte a una caravana.</li>
+    </ul>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 data-icon="🔒">Cómo usamos los datos</h2>
+      <ul>
+        <li>Mostrar posiciones en el mapa compartido</li>
+        <li>Calcular rutas y alertas de fotomultas</li>
+        <li>Mostrar información de peajes en ruta</li>
+        <li>Enviar audio PTT entre participantes</li>
+        <li>Mejorar la app con analíticas anónimas</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 data-icon="🤝">Con quién compartimos</h2>
+      <ul>
+        <li>Participantes de tu misma caravana</li>
+        <li>Firebase (Google) — base de datos y almacenamiento</li>
+        <li>API Castormar — rutas, búsquedas y peajes</li>
+        <li>RevenueCat — gestión de suscripciones</li>
+        <li>Google AdMob — publicidad (plan gratuito)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="📱">Permisos requeridos</h2>
+    <div style="margin-top:4px">
+      <span class="pill">📍 Ubicación (siempre)</span>
+      <span class="pill">🔵 Bluetooth</span>
+      <span class="pill">🎙️ Micrófono</span>
+      <span class="pill">🌐 Internet</span>
+      <span class="pill">🔔 Notificaciones</span>
+    </div>
+    <p style="margin-top:12px">Negar permisos de ubicación o Bluetooth desactiva las funciones principales de la app. El micrófono solo se usa cuando mantienes presionado el botón PTT.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="🗑️">Retención y eliminación</h2>
+    <ul>
+      <li>Los datos de posición se eliminan de Firebase cuando sales de la caravana.</li>
+      <li>El audio PTT es efímero — se elimina tras la reproducción o al cerrar la sesión.</li>
+      <li>Los mensajes de texto se conservan mientras la caravana esté activa.</li>
+      <li>Puedes solicitar la eliminación de tus datos escribiéndonos.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="💳">Suscripciones y pagos</h2>
+    <p>Caravan ofrece un plan gratuito y un plan <strong>Caravan Pro</strong> con funciones adicionales. Los pagos se procesan a través de Google Play o App Store. La gestión de suscripciones se realiza mediante RevenueCat. Puedes cancelar en cualquier momento desde la configuración de tu tienda.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="⚖️">Términos de uso</h2>
+    <ul>
+      <li>Debes usar la app de forma legal y segura. Está prohibido el acoso, el contenido ilegal y el uso que ponga en riesgo la seguridad vial.</li>
+      <li>No uses la app mientras conduces sin manos libres.</li>
+      <li>La disponibilidad puede variar por conectividad, hardware o plataformas de terceros.</li>
+      <li>La app se ofrece "tal cual", sin garantía de disponibilidad continua.</li>
+      <li>Nos reservamos el derecho de modificar estas políticas con aviso previo.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="✉️">Contacto</h2>
+    <div class="contact-box">
+      <p>Para preguntas sobre privacidad, solicitudes de eliminación de datos o soporte:</p>
+      <p style="margin-top:8px"><strong>Email:</strong> <a href="mailto:soporte@castormar.com">soporte@castormar.com</a></p>
+      <p><strong>Web:</strong> <a href="https://caravan.castormar.com" target="_blank">caravan.castormar.com</a></p>
+    </div>
+  </div>
+</main>
+</article>
+
+<!-- ═══════════════════════════════ ENGLISH ═══════════════════════════════ -->
+<article data-lang="en">
+<main>
+  <div class="hero">
+    <div class="badge">✓ Official store document</div>
+    <h1>Terms of Use & <span>Privacy Policy</span></h1>
+    <p>Caravan — Road convoy coordination app</p>
+    <div class="meta-row" style="justify-content:center">
+      <div class="meta-item"><strong>Last updated:</strong> May 11, 2026</div>
+      <div class="meta-item"><strong>Version:</strong> 1.0</div>
+      <div class="meta-item"><strong>Controller:</strong> Caravan / Castor Team</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="📍">Data we collect</h2>
+    <p>To provide caravan features, Caravan collects and processes:</p>
+    <ul>
+      <li><strong>Real-time GPS location</strong> — to show your position on the shared map while the caravan is active.</li>
+      <li><strong>BLE (Bluetooth) identifiers</strong> — for offline communication between nearby devices.</li>
+      <li><strong>Connectivity status</strong> — internet and Bluetooth, to show each participant's status.</li>
+      <li><strong>Temporary PTT audio</strong> — short voice recordings for the walkie-talkie. Deleted after playback.</li>
+      <li><strong>Text messages</strong> — sent within the caravan session.</li>
+      <li><strong>Username</strong> — chosen by you when creating or joining a caravan.</li>
+    </ul>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2 data-icon="🔒">How we use data</h2>
+      <ul>
+        <li>Show positions on the shared map</li>
+        <li>Calculate routes and speed camera alerts</li>
+        <li>Show toll information on routes</li>
+        <li>Send PTT audio between participants</li>
+        <li>Improve the app with anonymous analytics</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 data-icon="🤝">Who we share with</h2>
+      <ul>
+        <li>Participants in your caravan</li>
+        <li>Firebase (Google) — database and storage</li>
+        <li>Castormar API — routes, search and tolls</li>
+        <li>RevenueCat — subscription management</li>
+        <li>Google AdMob — advertising (free plan)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="📱">Required permissions</h2>
+    <div style="margin-top:4px">
+      <span class="pill">📍 Location (always)</span>
+      <span class="pill">🔵 Bluetooth</span>
+      <span class="pill">🎙️ Microphone</span>
+      <span class="pill">🌐 Internet</span>
+      <span class="pill">🔔 Notifications</span>
+    </div>
+    <p style="margin-top:12px">Denying location or Bluetooth permissions disables the main features. The microphone is only used when you hold the PTT button.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="🗑️">Retention and deletion</h2>
+    <ul>
+      <li>Position data is deleted from Firebase when you leave the caravan.</li>
+      <li>PTT audio is ephemeral — deleted after playback or session end.</li>
+      <li>Text messages are kept while the caravan is active.</li>
+      <li>You can request data deletion by contacting us.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="💳">Subscriptions and payments</h2>
+    <p>Caravan offers a free plan and a <strong>Caravan Pro</strong> plan with additional features. Payments are processed through Google Play or the App Store. Subscription management is handled by RevenueCat. You can cancel at any time from your store settings.</p>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="⚖️">Terms of use</h2>
+    <ul>
+      <li>You must use the app legally and safely. Harassment, illegal content, and use that endangers road safety are prohibited.</li>
+      <li>Do not use the app while driving without hands-free.</li>
+      <li>Availability may vary due to connectivity, hardware, or third-party platforms.</li>
+      <li>The app is provided "as is", without guarantee of continuous availability.</li>
+      <li>We reserve the right to modify these policies with prior notice.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-icon="✉️">Contact</h2>
+    <div class="contact-box">
+      <p>For privacy questions, data deletion requests, or support:</p>
+      <p style="margin-top:8px"><strong>Email:</strong> <a href="mailto:soporte@castormar.com">soporte@castormar.com</a></p>
+      <p><strong>Web:</strong> <a href="https://caravan.castormar.com" target="_blank">caravan.castormar.com</a></p>
+    </div>
+  </div>
+</main>
+</article>
+
+<footer>
+  © 2026 Caravan / Castor Team · <a href="mailto:soporte@castormar.com" style="color:var(--accent)">soporte@castormar.com</a>
+</footer>
+
+<script>
+  const buttons = document.querySelectorAll('.lang-btn');
+  const blocks = document.querySelectorAll('[data-lang]');
+  function setLang(lang) {
+    blocks.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    buttons.forEach(b => b.classList.toggle('active', b.dataset.target === lang));
+    document.documentElement.lang = lang;
+  }
+  buttons.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.target)));
+</script>
+</body>
+</html>
